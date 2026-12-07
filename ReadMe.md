@@ -1,6 +1,7 @@
 [![Releases](https://img.shields.io/github/downloads/Scroptss/T7patch/total.svg)](https://github.com/Scroptss/T7patch/)
 
 # T7Patch
+Discord: https://discord.gg/JUP44cgQZ
 Original Repo: https://github.com/shiversoftdev/t7patch
 
 All security patches from [shiversoftdev's public repo](https://github.com/shiversoftdev/Black-Ops-3-Projects) (v2.03) are included in this patch. 
